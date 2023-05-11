@@ -1,2 +1,2 @@
 # Agrofy
-Agrofy startup
+Agriculture startup
