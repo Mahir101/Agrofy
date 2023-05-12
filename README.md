@@ -52,7 +52,7 @@ Contributions to Agrofy are welcome! If you would like to contribute to the proj
 
 ## License
 
-Agrofy is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) License(LICENSE).
+Agrofy is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) License](LICENSE).
 
 Please note that Creative Commons licenses make no warranties regarding the use of this document or the information or works provided. Creative Commons disclaims liability for damages resulting from the use of this document or the information or works provided hereunder.
 
