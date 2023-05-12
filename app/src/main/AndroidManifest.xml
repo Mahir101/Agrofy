@@ -3,27 +3,75 @@
     xmlns:tools="http://schemas.android.com/tools"
     package="org.lant.agrofy">
 
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.READ_SMS" />
+
+
     <application
-        android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
+        tools:targetApi="31"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
+        android:screenOrientation="portrait"
         android:supportsRtl="true"
-        android:theme="@style/Theme.MyApplication"
-        tools:targetApi="31">
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+        android:usesCleartextTraffic="true"
+        tools:ignore="LockedOrientationActivity">
+
+
+        <activity android:name="org.lant.agrofy.activities.AboutActivity"></activity>
+
+        <activity android:name="org.lant.agrofy.activities.CollectionCentreActivity" />
+
+        <activity android:name="org.lant.agrofy.activities.PaymentDetailActivity" />
+        <activity android:name="org.lant.agrofy.activities.SearchActivity" />
+        <activity android:name="org.lant.agrofy.activities.RequestDetailActivity" />
+        <activity android:name="org.lant.agrofy.activities.BookSlotActivity" />
+        <activity android:name="org.lant.agrofy.activities.CartActivity" />
+        <activity android:name="org.lant.agrofy.activities.SellActivity" />
+        <activity android:name="org.lant.agrofy.activities.ProfileActivity" />
         <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:label="@string/app_name"
-            android:theme="@style/Theme.MyApplication.NoActionBar">
+            android:name="org.lant.agrofy.activities.LanguageActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name="org.lant.agrofy.activities.MainActivity" />
+        <activity
+            android:name="org.lant.agrofy.activities.SplashActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-    </application>
+        <activity
+            android:name="org.lant.agrofy.activities.SelectCropActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="org.lant.agrofy.activities.RegisterDetailsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="org.lant.agrofy.activities.VerifyOTPActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="org.lant.agrofy.activities.LoginActivity"
+            android:screenOrientation="portrait" />
+        <meta-data
+            android:name="org.google.android.geo.API_KEY"
+            android:value="AIzaSyCepulR-9Z9M5eI_-V6ckqFqdDm_eOlxtA" />
+
+        </application>
 
 </manifest>
